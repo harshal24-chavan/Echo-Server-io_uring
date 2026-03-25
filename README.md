@@ -6,11 +6,11 @@
 - **Async operations:** io_uring is by default asynchronous -> so we need to keep track of what receipt we send into SQEs inorder to deliver it to correct client after getting it from CQEs.
     - **RequestData:** we make a data structure using struct which handles the io_uring operations states (Event Types -> accept, read, write), client information ->(file descriptors, address, address_length, message_buffer).
 
-  ### To run the echo server:
-  ```bash
-  g++ main.cpp -o echo_server -luring && ./echo_server
-  ```
-  ### To test the echo server: (we'll use Netcat)
-  ```bash
-  nc localhost 8080
-  ```
+### To run the echo server:
+```bash
+g++ main.cpp -o echo_server -luring && ./echo_server
+```
+### To test the echo server: (we'll use Netcat)
+```bash
+nc localhost 8080
+```
